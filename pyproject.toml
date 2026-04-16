@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "tohermes"
+version = "0.1.0"
+description = "将主流 LLM 训练数据格式转换为 NousResearch Hermes ChatML 格式"
+requires-python = ">=3.8"
+authors = [{name = "wanzichao"}]
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+tohermes = "tohermes.cli:main"
+
+[tool.setuptools.packages.find]
+exclude = ["tests*"]
